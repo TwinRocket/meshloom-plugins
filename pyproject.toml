@@ -2,7 +2,7 @@
 name = "meshloom-plugins"
 version = "0.0.0"
 description = "Validation tooling of the Meshloom plugin catalogue (not a package)"
-license = "MIT"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = [
     # Catalogue entries (plugins/<id>.yaml).

@@ -32,5 +32,7 @@ come later; until then this repository holds the entries and their validation on
 
 ## Licence
 
-The repository's own files are under the MIT licence (`LICENSE`). Each plugin keeps its
-own licence, which must be on the accepted list.
+The repository's own files (validator, workflows, schema, docs) are under the Apache
+License 2.0 (`LICENSE`, `NOTICE`). The plugin template (`template/`) stays MIT, so you can
+start a plugin from it under any accepted licence. Each plugin keeps its own licence,
+which must be on the accepted list.
